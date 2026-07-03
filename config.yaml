@@ -1,0 +1,30 @@
+app_name: SOMETHING
+provider: groq
+ollama:
+  host: http://localhost:11434
+  model: qwen3:latest
+gemini:
+  api_key: ''
+  model: gemini-2.0-flash
+groq:
+  api_key: ''
+  model: llama-3.3-70b-versatile
+timer:
+  break_interval_minutes: 45
+  break_duration_minutes: 5
+  enabled: true
+quotes:
+  interval_minutes: 30
+  enabled: true
+memory:
+  profile_path: data/user_profile.json
+  sessions_path: data/sessions.json
+  max_sessions: 20
+  compress_threshold: 20
+  keep_recent: 10
+  auto_learn: true
+notifications:
+  urgency: normal
+  expire_time_ms: 10000
+user:
+  name: ''
